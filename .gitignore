@@ -1,0 +1,56 @@
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+
+# MLflow generated files and database
+mlruns/
+mlartifacts/
+mlflow.db*
+ 
+# Large generated feature dataset
+data/processed/sales_features.csv
+
+# Editor settings
+.vscode/
+.idea/
+
+# Test and coverage files
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+# Generated notebook datasets
+notebooks/data/processed/*.csv
+
+# Experimental model artifacts
+models/mlflow_candidates/
